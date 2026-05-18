@@ -1,0 +1,6 @@
+.opportunity-card, .organization-profile, .impact-stat, .event, .dashboard-item {
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #e7e7e7;
+  border-radius: 5px;
+}
