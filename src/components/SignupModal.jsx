@@ -9,11 +9,11 @@ function SignupModal() {
 
   return (
     <div>
-      <button onClick={toggleModal}>Sign Up</button>
+      <button onClick={toggleModal} type="button" aria-label="Open Signup Form">Sign Up</button>
       {isOpen && (
         <div className="modal">
           <h2>Sign Up Form</h2>
-          <button onClick={toggleModal}>Close</button>
+          <button onClick={toggleModal} type="button" aria-label="Close Signup Form">Close</button>
         </div>
       )}
     </div>
